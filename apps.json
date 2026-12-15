@@ -1,0 +1,33 @@
+{
+  "name": "GoodPoints",
+  "subtitle": "Silly points for the people you text",
+  "iconURL": "https://raw.githubusercontent.com/nrb171/GoodPoints-AltStore/main/icon.png",
+  "tintColor": "#7B5CF0",
+  "apps": [
+    {
+      "name": "GoodPoints",
+      "bundleIdentifier": "com.goodpoints.GoodPoints",
+      "developerName": "nrb171",
+      "subtitle": "Award points in Messages",
+      "localizedDescription": "An iMessage app for awarding each other silly points and keeping score.",
+      "iconURL": "https://raw.githubusercontent.com/nrb171/GoodPoints-AltStore/main/icon.png",
+      "tintColor": "#7B5CF0",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "5",
+          "date": "2026-12-15",
+          "localizedDescription": "Live summary bubble, own points on the scoreboard, rename and remove point types.",
+          "downloadURL": "https://github.com/nrb171/GoodPoints-AltStore/releases/download/v1.4/GoodPoints.ipa",
+          "size": 369624,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
