@@ -15,6 +15,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "6",
+          "date": "2026-12-16",
+          "localizedDescription": "Rewards: offer rewards the other person can claim with their points, with an emoji or Genmoji picture.",
+          "downloadURL": "https://github.com/nrb171/GoodPoints-AltStore/releases/download/v1.5/GoodPoints.ipa",
+          "size": 473383,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4",
           "buildVersion": "5",
           "date": "2026-12-15",
